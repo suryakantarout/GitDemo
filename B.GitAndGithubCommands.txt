@@ -1,0 +1,17 @@
+1st time need to configure github in our system:
+
+git config --global user.name "suryakantarout"
+git config --global user.email "suryakanta.cet12@gmail.com"
+git config --global color.ui auto
+
+Mandatory Commands:
+--------------------
+>> git init
+>> git remote add origin https://github.com/suryakantarout/GitDemo.git
+>> git pull origin main
+
+>> git status
+>> git add .
+>> git status
+>> git commit -m "Commit message"
+>> git push
